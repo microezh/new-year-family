@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102d28">
+  <meta name="description" content="Новогоднее поздравление для самой любимой семьи — от Лизы и Аси.">
+  <title>С Новым 2027 годом, наша семья!</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--pine:#102d28;--pine2:#1d443b;--cream:#fbf5e9;--gold:#e5c98d;--red:#a94745;--ink:#24332e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+    .hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:80px 22px 90px;background:radial-gradient(ellipse at 50% 20%,#31584b 0,#1a3d34 42%,#0d2824 100%);color:#fff;isolation:isolate;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(229,201,141,.22);border-radius:50%;width:min(78vw,760px);aspect-ratio:1;z-index:-1}.hero:after{width:min(92vw,900px);border-color:rgba(229,201,141,.12)}
+    .glow{position:absolute;width:420px;height:420px;background:#d4ad6a;filter:blur(130px);opacity:.13;border-radius:50%;top:5%;left:calc(50% - 210px);z-index:-1}
+    .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:700;margin-bottom:22px}
+    h1,h2,.script{font-family:'Cormorant Garamond',Georgia,serif}
+    h1{font-size:clamp(54px,10vw,112px);line-height:.9;font-weight:600;letter-spacing:-.035em;margin:0 auto 24px;max-width:900px}
+    h1 span{display:block;color:var(--gold);font-style:italic}
+    .hero p{max-width:540px;margin:0 auto;color:#e8e9df;font-size:clamp(14px,2vw,17px);line-height:1.8}
+    .hero-actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:34px}
+    button{font:inherit;cursor:pointer;border:0}
+    .primary{padding:15px 25px;border-radius:999px;background:var(--gold);color:#26372f;font-weight:800;box-shadow:0 10px 35px #0003;transition:.2s}
+    .primary:hover{transform:translateY(-3px);box-shadow:0 14px 35px #0005}
+    .music{position:fixed;right:20px;top:20px;z-index:10;background:#fbf5e9ed;color:var(--pine);border:1px solid #e5c98d;border-radius:999px;padding:11px 16px;font-size:12px;font-weight:800;box-shadow:0 6px 24px #0002}
+    .music .dot{display:inline-block;width:7px;height:7px;background:var(--red);border-radius:50%;margin-right:7px;vertical-align:1px}
+    .scroll-note{position:absolute;bottom:25px;left:0;right:0;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c6d1c7}
+    .scroll-note:after{content:'↓';display:block;font-size:20px;margin-top:7px;color:var(--gold)}
+    .section{padding:100px 22px}.wrap{max-width:1050px;margin:auto}.center{text-align:center}.kicker{color:var(--red);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+    h2{font-size:clamp(42px,6vw,66px);line-height:1;margin:15px 0 20px;color:var(--pine);font-weight:600}
+    .intro{max-width:690px;margin:0 auto;color:#68736b;line-height:1.9;font-size:15px}
+    .wish-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px}
+    .wish{padding:34px 32px 32px;border-radius:22px;background:#fffdf8;border:1px solid #eee4d3;box-shadow:0 15px 45px #26372f0b;position:relative;overflow:hidden}
+    .wish:after{content:'✦';position:absolute;right:20px;top:12px;color:#ead9b5;font-size:30px}
+    .wish .emoji{font-size:27px}.wish h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--pine);font-size:34px;margin:10px 0}.wish p{font-size:14px;line-height:1.85;color:#657168;margin:0}
+    .gallery{background:#f1e9da}.photos{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:45px;align-items:start}
+    figure{margin:0;background:#fffdf8;padding:12px 12px 20px;border-radius:18px;box-shadow:0 18px 50px #33291c18;transform:rotate(-1.3deg)}figure:nth-child(2){transform:rotate(1.5deg);margin-top:35px}
+    figure img{display:block;width:100%;aspect-ratio:1.45;object-fit:cover;border-radius:11px}figcaption{text-align:center;padding:17px 8px 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;color:var(--pine)}
+    .family{background:var(--pine);color:#f8f2e7;text-align:center;padding:100px 22px 110px;position:relative;overflow:hidden}
+    .family h2{color:#fff}.family .kicker{color:var(--gold)}.family .message{max-width:720px;margin:25px auto 0;color:#e1e8df;font-size:16px;line-height:2}
+    .signature{margin-top:34px;color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-style:italic}
+    .paw{font-size:27px;letter-spacing:10px;margin-top:25px}
+    footer{background:#0b211e;color:#aab8ad;text-align:center;padding:23px;font-size:11px;letter-spacing:.08em}
+    .snow{pointer-events:none;position:fixed;inset:0;z-index:5;overflow:hidden}.flake{position:absolute;top:-15px;color:#fff;opacity:.75;animation:fall linear infinite;text-shadow:0 0 5px #fff}
+    @keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+    .spark{color:var(--gold);font-size:20px;margin:0 8px}
+    @media(max-width:650px){.section{padding:76px 18px}.wish-grid,.photos{grid-template-columns:1fr}.wish{padding:28px 24px}.photos{gap:20px}figure:nth-child(2){margin-top:0;transform:rotate(1deg)}figure{transform:rotate(-1deg)}.music{top:12px;right:12px}.hero{padding-top:90px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <button class="music" id="musicBtn" type="button" aria-pressed="false"><span class="dot"></span><span id="musicLabel">Включить музыку</span></button>
+
+  <header class="hero" id="top">
+    <div class="glow"></div>
+    <div>
+      <div class="eyebrow">Самым родным людям на свете</div>
+      <h1>С Новым <span>2027 годом!</span></h1>
+      <p>Пусть этот год будет таким же тёплым, как наши семейные вечера, таким же ярким, как огоньки на ёлке, и таким же уютным, как сонная Ася на любимом пледе.</p>
+      <div class="hero-actions"><button class="primary" id="openBtn">Открыть наше поздравление <span class="spark">✧</span></button></div>
+    </div>
+    <div class="scroll-note">Внутри немного любви</div>
+  </header>
+
+  <main>
+    <section class="section" id="wishes">
+      <div class="wrap center">
+        <div class="kicker">Для моей любимой семьи</div>
+        <h2>Пусть сбывается хорошее</h2>
+        <p class="intro">Мамочка, папочка, этот маленький сайт — напоминание о том, как сильно я вас люблю. Спасибо, что вы рядом, поддерживаете, смешите и делаете любой дом самым настоящим домом.</p>
+        <div class="wish-grid">
+          <article class="wish"><div class="emoji">🌷</div><h3>Мамочке Наташе</h3><p>Желаю тебе побольше поводов улыбаться, крепкого здоровья, душевного спокойствия и исполнения самых заветных желаний. Пусть каждый день приносит что-нибудь доброе, а забота и любовь всегда возвращаются к тебе вдвойне. Обнимаю крепко!</p></article>
+          <article class="wish"><div class="emoji">⭐</div><h3>Папочке Сереже</h3><p>Желаю сил, здоровья, удачи во всех делах и побольше радостных моментов. Пусть всё задуманное получается, проблемы обходят стороной, а дома всегда ждут уют, вкусный чай и самые любимые люди. Спасибо тебе за всё!</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery">
+      <div class="wrap center">
+        <div class="kicker">Немного новогоднего настроения</div>
+        <h2>Пушистая праздничная бригада</h2>
+        <p class="intro">Ася лично проверила праздничную атмосферу. Говорит, всё готово: подарки, уют и обязательная порция милоты!</p>
+        <div class="photos">
+          <figure><img src="assets/cat-choir.webp" alt="Четыре удивлённые кошки будто поют новогоднюю песню"><figcaption>Когда все уже готовы встречать Новый год</figcaption></figure>
+          <figure><img src="assets/cats-santa.webp" alt="Два котёнка в красных костюмах Санта-Клауса"><figcaption>Ася выбрала праздничный дресс-код 🎅</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="family">
+      <div class="wrap">
+        <div class="kicker">Самое главное</div>
+        <h2>Моя любимая команда</h2>
+        <p class="message">Пусть в новом году у нас будет больше совместных моментов, тёплых разговоров, смешных историй и поводов собираться вместе. Желаю нашей семье здоровья, мира, благополучия и побольше счастливых дней. И пусть Ася продолжает радовать нас своим характером, мурчанием и маленькими шалостями.</p>
+        <div class="signature">С любовью, ваша Лиза ❤️</div>
+        <div class="paw">🐾 ✨ 🐾</div>
+        <p style="font-size:12px;color:#b9c9bd;margin-top:14px">И, конечно, от Аси тоже. Просто она пока занята сном.</p>
+      </div>
+    </section>
+  </main>
+  <footer>Сделано с любовью для Наташи, Серёжи и Аси · Новый год 2027</footer>
+
+  <script>
+    // Лёгкий снегопад
+    const snow = document.getElementById('snow');
+    for (let i = 0; i < 38; i++) {
+      const f = document.createElement('span');
+      f.className = 'flake'; f.textContent = Math.random() > .5 ? '❄' : '·';
+      f.style.left = Math.random() * 100 + '%';
+      f.style.fontSize = (8 + Math.random() * 12) + 'px';
+      f.style.animationDuration = (9 + Math.random() * 15) + 's';
+      f.style.animationDelay = (-Math.random() * 20) + 's';
+      f.style.setProperty('--drift', (Math.random() * 100 - 50) + 'px');
+      snow.appendChild(f);
+    }
+    document.getElementById('openBtn').addEventListener('click', () => {
+      document.getElementById('wishes').scrollIntoView({behavior:'smooth'});
+    });
+
+    // Небольшая оригинальная мелодия на Web Audio API — без сторонних музыкальных файлов.
+    let audioCtx = null, melodyTimer = null, noteIndex = 0, playing = false;
+    const notes = [523.25,659.25,783.99,659.25,587.33,659.25,698.46,587.33,523.25,392.00,440.00,523.25,493.88,440.00,392.00,349.23];
+    function playNote(freq, duration=0.32) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+      osc.type = 'sine'; osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.075, audioCtx.currentTime + 0.025);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + duration + 0.03);
+    }
+    const musicBtn = document.getElementById('musicBtn'), musicLabel = document.getElementById('musicLabel');
+    musicBtn.addEventListener('click', async () => {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      playing = !playing;
+      if (playing) {
+        musicLabel.textContent = 'Выключить музыку'; musicBtn.setAttribute('aria-pressed','true');
+        playNote(notes[noteIndex++ % notes.length]);
+        melodyTimer = setInterval(() => { if (playing) playNote(notes[noteIndex++ % notes.length]); }, 390);
+      } else {
+        musicLabel.textContent = 'Включить музыку'; musicBtn.setAttribute('aria-pressed','false');
+        clearInterval(melodyTimer);
+      }
+    });
+  </script>
+</body>
+</html>
